@@ -149,10 +149,10 @@
 <p>We store the records you create so they are available whenever you sign in:</p>
 <ul>
   <li><strong>Sales</strong>: product name, category, quantity, cost, price, date, tags, notes and an optional photo</li>
-  <li><strong>Expenses</strong>: name, category, amount, date, vendor, notes, an optional receipt photo, and whether and how often the expense repeats</li>
+  <li><strong>Expenses</strong>: name, category, amount, date, vendor, notes, an optional receipt photo, whether and how often the expense repeats, and any mileage distance and rate you enter</li>
   <li><strong>Inventory</strong>: item name, category, quantity, purchase price and date, tags, notes and an optional photo</li>
   <li><strong>Businesses</strong>: business names, descriptions and your default business</li>
-  <li><strong>Goals and preferences</strong>: profit goals, category choices, custom categories and currency</li>
+  <li><strong>Goals and preferences</strong>: profit goals and when you reach them, category choices, custom categories and currency</li>
 </ul>
 <p>Please do not put sensitive information, such as card numbers or government ID numbers, in notes or photos.</p>
 
@@ -172,31 +172,31 @@
 
 <h2 id="2-information-on-your-device">2. Information Kept on Your Device</h2>
 <h3 id="21-local-data">2.1 Saved App Data</h3>
-<p>To load faster, the App keeps a copy of your sales, expenses, inventory, goals and categories on your device. Some information is kept only on your device and is not sent to our servers:</p>
+<p>To load faster, the App keeps a copy of your sales, expenses, inventory, goals and categories on your device. If you add a record while offline, the App keeps it and any photo on your device until it can sync. It also remembers your most recent entry so you can add a similar one quickly. Some information is kept only on your device and is not sent to our servers:</p>
 <ul>
   <li>Saved filters, sort order and quick templates</li>
-  <li>Tax settings, including your selected state</li>
+  <li>Tax settings, including your selected state, and your default mileage rate</li>
   <li>Appearance and reminder settings, and milestones you have reached</li>
 </ul>
 <p>Your sign-in session is kept in your device's secure storage (iOS Keychain or Android Keystore).</p>
 
-<h3 id="22-biometric-login">2.2 Face ID, Touch ID and Fingerprint Login (Optional)</h3>
+<h3 id="22-biometric-login">2.2 Face ID, Touch ID and Fingerprint Lock (Optional)</h3>
 <ul>
   <li>Your face or fingerprint data is handled entirely by your device. The App never sees, collects or stores it.</li>
-  <li>If you turn on biometric login, the App saves your user ID, <strong>email address and password</strong> in your device's encrypted secure storage. After your device confirms it is you, the App uses them to sign you in.</li>
-  <li>Turning off biometric login in Settings removes these saved details from your device.</li>
-  <li>Signing out or deleting your account does not currently remove them. If you are finished with a device, turn off biometric login first.</li>
+  <li>If you turn on the biometric lock, the App saves your ProfitTracker user ID in your device's encrypted secure storage, so it knows which account to lock. It does not save your password.</li>
+  <li>Turning off the lock, signing out or deleting your account removes this from your device.</li>
+  <li><strong>Versions before 1.5</strong> offered biometric login, which saved your email address and password in the same encrypted storage. If you used it, update the App and open it. Version 1.5 and later remove those saved details automatically.</li>
 </ul>
 
 <h3 id="23-reminders">2.3 Reminders</h3>
-<p>If you allow notifications, the App schedules daily reminders. They are created on your device, not sent from our servers. Some reminders include figures from your records, such as weekly profit or inventory value, and may appear on your lock screen. You can turn reminders off in the App or in your device settings.</p>
+<p>If you allow notifications, the App shows daily reminders, a weekly recap, and alerts about your goals and milestones. They are created on your device, not sent from our servers. Some include figures from your records, such as weekly profit or inventory value, and may appear on your lock screen. You can turn reminders off in the App or in your device settings.</p>
 
 <h3 id="24-exported-files">2.4 Exported Files</h3>
-<p>When you export to Excel, the App creates the file on your device and opens the share menu. You choose where it goes, and that app or service handles it from there. A copy stays in the App's private storage until you remove the App.</p>
+<p>When you export your records, the App creates the file on your device and opens the share menu. You choose where it goes, and that app or service handles it from there. A copy stays in the App's private storage until you remove the App.</p>
 
 <h2 id="3-how-we-use-your-information">3. How We Use Your Information</h2>
 <ul>
-  <li><strong>To run the App</strong>: manage your account, store and sync your records, calculate profit and tax estimates, create repeating expenses, and show reports</li>
+  <li><strong>To run the App</strong>: manage your account, store and sync your records, calculate profit and tax estimates, create repeating expenses, and show reports and reminders</li>
   <li><strong>To manage subscriptions</strong>: check whether you have Premium and restore purchases</li>
   <li><strong>To communicate with you</strong>: send account emails, answer support requests, and tell you about important changes. We send promotional emails only if you agree to them.</li>
   <li><strong>To keep the App safe and working</strong>: prevent abuse, fix problems and protect accounts</li>
@@ -235,20 +235,20 @@
 <h2 id="6-retention-and-deletion">6. Retention and Deletion</h2>
 <ul>
   <li><strong>While you have an account</strong>: we keep your information until you delete it or your account.</li>
-  <li><strong>Individual records</strong>: you can delete sales, expenses and inventory items in the App. Deleting a record also deletes its photo.</li>
+  <li><strong>Individual records</strong>: you can delete sales, expenses and inventory items in the App. Its photo is also removed once no other record uses it.</li>
   <li><strong>Your account</strong>: go to Settings &gt; Danger Zone &gt; Delete Account, or email us. We permanently delete your account, profile, business records and photos within 30 days.</li>
   <li><strong>Backups</strong>: remaining backup copies are removed within 90 days of account deletion.</li>
   <li><strong>Subscription records</strong>: we may keep these for up to 7 years for tax and legal reasons. They do not include your business records.</li>
 </ul>
-<p>Deleting your account clears the saved copies of your sales, expenses and inventory from the device you use. Items such as saved filters, templates and biometric login details can remain on that device. Turn off biometric login before you delete your account, then remove the App to clear the rest.</p>
+<p>Signing out or deleting your account also clears your saved records, filters, templates, settings and any entries that have not synced from the device you are using. Exported files stay on the device until you remove the App. If you are signed in on other devices, sign out there too. Versions before 1.5 cleared less, so update the App first.</p>
 <p>Deleting your account does not cancel a subscription. Cancel it separately through Apple or Google.</p>
 
 <h2 id="7-your-rights-and-choices">7. Your Rights and Choices</h2>
 <ul>
   <li><strong>See and correct</strong>: view and edit your records in the App, and update your name and phone number in Settings.</li>
-  <li><strong>Get a copy</strong>: Premium users can export sales and expenses to Excel. Anyone can email us for a copy of their data, including inventory, at no charge.</li>
+  <li><strong>Get a copy</strong>: you can export sales and expenses to CSV on any plan, or to Excel with Premium. Anyone can email us for a copy of their data, including inventory, at no charge.</li>
   <li><strong>Delete</strong>: see Section 6.</li>
-  <li><strong>Withdraw permission</strong>: turn off camera, photos, notifications or biometric login at any time.</li>
+  <li><strong>Withdraw permission</strong>: turn off camera, photos, notifications or the biometric lock at any time.</li>
 </ul>
 <p>To make a request, email <a href="mailto:profittrackerbusiness@gmail.com">profittrackerbusiness@gmail.com</a>. We may need to confirm that the account is yours. We respond within 30 days.</p>
 
