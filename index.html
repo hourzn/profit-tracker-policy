@@ -24,7 +24,7 @@
       "@type": "Organization",
       "name": "ProfitTracker"
     },
-    "dateModified": "2025-12-24"
+    "dateModified": "2026-12-23"
   }
   </script>
   <style>
@@ -99,12 +99,12 @@
 <body>
 <header>
   <nav class="nav">
-    <a class="logo" href="#/privacy" aria-label="ProfitTracker">
+    <a class="logo" href="./" aria-label="ProfitTracker">
       <span class="lock">PT</span>
       <span class="title">ProfitTracker • Policies</span>
     </a>
-    <a href="#/privacy" class="badge" style="margin-left:auto">Privacy Policy</a>
-    <a href="https://hourzn.github.io/profit-tracker-policy/terms/" class="badge">Terms &amp; Conditions</a>
+    <a href="./" class="badge" style="margin-left:auto">Privacy Policy</a>
+    <a href="./terms/" class="badge">Terms &amp; Conditions</a>
   </nav>
 </header>
 
@@ -122,459 +122,162 @@
         <nav id="toc-list" aria-label="Table of contents"></nav>
       </aside>
       <article class="card content prose" id="content">
-        <p><strong>Last Updated: December 24, 2025</strong></p>
+        <p><strong>Last Updated: December 23, 2026</strong></p>
+
+<h2 id="summary">The Short Version</h2>
+<ul>
+  <li>We collect the account details you give us and the business records you enter, so the App can store them, sync them and work out your profit.</li>
+  <li>We do not sell your data, show ads, or track you across other apps or websites. The App contains no advertising or analytics SDKs.</li>
+  <li>Two companies process data for us: Supabase (accounts, database and photo storage) and RevenueCat (subscriptions). Apple or Google handles your payment.</li>
+  <li>You can delete your account and its data in Settings, or by emailing us.</li>
+</ul>
 
 <h2 id="introduction">Introduction</h2>
-<p>ProfitTracker ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application ("the App"). Please read this policy carefully.</p>
-<p>By using ProfitTracker, you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree with our policies and practices, please do not use the App.</p>
+<p>ProfitTracker ("we," "our," or "us") provides the ProfitTracker mobile application ("the App"). This Privacy Policy explains what information the App collects, how we use it, who we share it with, how long we keep it, and the choices you have. If you do not agree with this policy, please do not use the App.</p>
 
 <h2 id="1-information-we-collect">1. Information We Collect</h2>
-<h3 id="11-personal-information-you-provide">1.1 Personal Information You Provide</h3>
+<h3 id="11-account-information">1.1 Account Information</h3>
 <p>When you create an account, we collect:</p>
 <ul>
-  <li><strong>Email address</strong>: Used for account creation, authentication, and communication</li>
-  <li><strong>Password</strong>: Encrypted and stored securely; we never store plain-text passwords</li>
-  <li><strong>First name</strong>: Required during registration for account identification</li>
-  <li><strong>Last name</strong>: Required during registration for account identification</li>
-  <li><strong>Phone number</strong>: Optional during registration; can be updated in Settings</li>
+  <li><strong>Email address</strong>: used to sign you in, confirm your account and reset your password</li>
+  <li><strong>Password</strong>: stored on our servers only as a secure hash, never as plain text</li>
+  <li><strong>First and last name</strong></li>
+  <li><strong>Phone number</strong>: optional when you register</li>
 </ul>
 
-<h3 id="12-business-data-you-create">1.2 Business Data You Create</h3>
-<p>When you use the App, you create and store:</p>
+<h3 id="12-business-records">1.2 Business Records You Enter</h3>
+<p>We store the records you create so they are available whenever you sign in:</p>
 <ul>
-  <li><strong>Sales transactions</strong>: Product names, sale prices, costs, fees, dates, categories, quantities, platforms, notes</li>
-  <li><strong>Expense records</strong>: Expense names, amounts, dates, categories, descriptions, notes</li>
-  <li><strong>Inventory items</strong>: Product names, purchase prices, quantities, cost basis, dates, categories, photos, notes</li>
-  <li><strong>Business profiles</strong>: Business names, settings (for multi-business management)</li>
-  <li><strong>Product images</strong>: Photos of items you sell or inventory items (optional, uploaded from your photo library or camera)</li>
-  <li><strong>Receipt photos</strong>: Photos of expense receipts (optional, uploaded from your photo library or camera)</li>
-  <li><strong>Settings preferences</strong>: Tax rates, state/province, currency, appearance preferences (dark/light mode), default business selection</li>
-  <li><strong>Category preferences</strong>: Customized sales and expense category selections</li>
-  <li><strong>Saved filters</strong>: Named filter presets with category selections, search terms, and date ranges for quick access</li>
-  <li><strong>Premium subscription status</strong>: Whether you have an active subscription</li>
+  <li><strong>Sales</strong>: product name, category, quantity, cost, price, date, tags, notes and an optional photo</li>
+  <li><strong>Expenses</strong>: name, category, amount, date, vendor, notes, an optional receipt photo, and whether and how often the expense repeats</li>
+  <li><strong>Inventory</strong>: item name, category, quantity, purchase price and date, tags, notes and an optional photo</li>
+  <li><strong>Businesses</strong>: business names, descriptions and your default business</li>
+  <li><strong>Goals and preferences</strong>: profit goals, category choices, custom categories and currency</li>
 </ul>
+<p>Please do not put sensitive information, such as card numbers or government ID numbers, in notes or photos.</p>
 
-<h3 id="13-automatically-collected-information">1.3 Automatically Collected Information</h3>
-<p>When you use the App, we automatically collect:</p>
+<h3 id="13-photos-and-camera">1.3 Photos and Camera</h3>
+<p>Adding photos is optional. The App uses your camera only when you choose to take a photo, and it uploads only the photos you take or select in the App. An image file can contain embedded details, such as when or where it was taken. We do not read or use those details. You can turn off camera and photo access at any time in your device settings.</p>
+
+<h3 id="14-subscription-information">1.4 Subscription Information</h3>
+<p>If you view or buy a subscription, we receive your subscription status and purchase history through RevenueCat. We never receive your card number or other payment details.</p>
+
+<h3 id="15-technical-information">1.5 Technical Information</h3>
 <ul>
-  <li><strong>Device information</strong>: Device model, operating system version, unique device identifiers</li>
-  <li><strong>Usage data</strong>: Features accessed, time spent in the App, interaction patterns</li>
-  <li><strong>Error logs</strong>: Crash reports and technical diagnostics to improve App performance</li>
-  <li><strong>Analytics data</strong>: Aggregated and anonymized usage statistics</li>
-  <li><strong>Cache data</strong>: Temporary local storage of sales/expenses/inventory data for offline functionality and performance (stored on your device only)</li>
+  <li><strong>Connection data</strong>: when the App contacts Supabase or RevenueCat, those services receive technical information such as your IP address, app version and device type. RevenueCat may use your IP address to work out your country.</li>
+  <li><strong>App store reports</strong>: Apple or Google may give us crash reports and combined usage statistics if you have chosen to share them in your device settings.</li>
+  <li><strong>Support messages</strong>: if you email us, we receive your email address and what you write. The feedback button in Settings also adds your platform (iOS or Android) and app version to the draft, which you can edit before sending.</li>
 </ul>
+<p>We do not collect your precise location, contacts, browsing history or advertising identifier.</p>
 
-<h3 id="14-information-from-third-party-services">1.4 Information from Third-Party Services</h3>
-<p>We use third-party services that may collect information:</p>
+<h2 id="2-information-on-your-device">2. Information Kept on Your Device</h2>
+<h3 id="21-local-data">2.1 Saved App Data</h3>
+<p>To load faster, the App keeps a copy of your sales, expenses, inventory, goals and categories on your device. Some information is kept only on your device and is not sent to our servers:</p>
 <ul>
-  <li><strong>Supabase</strong>: Database and authentication provider (stores your account and business data)</li>
-  <li><strong>RevenueCat</strong>: Subscription management service (processes subscription status)</li>
-  <li><strong>Apple App Store / Google Play Store</strong>: Payment processing (we do not see your payment details)</li>
+  <li>Saved filters, sort order and quick templates</li>
+  <li>Tax settings, including your selected state</li>
+  <li>Appearance and reminder settings, and milestones you have reached</li>
 </ul>
+<p>Your sign-in session is kept in your device's secure storage (iOS Keychain or Android Keystore).</p>
 
-<h3 id="15-biometric-authentication-data">1.5 Biometric Authentication Data (Optional)</h3>
-<p>If you enable Face ID, Touch ID, or Fingerprint authentication:</p>
+<h3 id="22-biometric-login">2.2 Face ID, Touch ID and Fingerprint Login (Optional)</h3>
 <ul>
-  <li><strong>Biometric credentials</strong>: Your Face ID/Touch ID/Fingerprint data is NEVER collected, transmitted, or stored on our servers</li>
-  <li><strong>Local device storage only</strong>: When you enable biometric login, only your user ID and email are stored securely on your device using Expo SecureStore (encrypted device-level storage)</li>
-  <li><strong>Authentication process</strong>: The biometric authentication uses your device's native biometric system (iOS LocalAuthentication API or Android BiometricPrompt). Your actual biometric data never leaves your device</li>
-  <li><strong>Your control</strong>: You can enable or disable biometric login at any time in Settings. Disabling it removes the stored credentials from your device</li>
-  <li><strong>What we store</strong>: We only know whether you have biometric login enabled (a true/false preference), not your actual biometric data</li>
+  <li>Your face or fingerprint data is handled entirely by your device. The App never sees, collects or stores it.</li>
+  <li>If you turn on biometric login, the App saves your user ID, <strong>email address and password</strong> in your device's encrypted secure storage. After your device confirms it is you, the App uses them to sign you in.</li>
+  <li>Turning off biometric login in Settings removes these saved details from your device.</li>
+  <li>Signing out or deleting your account does not currently remove them. If you are finished with a device, turn off biometric login first.</li>
 </ul>
 
-<h3 id="16-photo-library-and-camera-access">1.6 Photo Library and Camera Access (Optional)</h3>
-<p>When you choose to attach images to transactions or inventory items:</p>
+<h3 id="23-reminders">2.3 Reminders</h3>
+<p>If you allow notifications, the App schedules daily reminders. They are created on your device, not sent from our servers. Some reminders include figures from your records, such as weekly profit or inventory value, and may appear on your lock screen. You can turn reminders off in the App or in your device settings.</p>
+
+<h3 id="24-exported-files">2.4 Exported Files</h3>
+<p>When you export to Excel, the App creates the file on your device and opens the share menu. You choose where it goes, and that app or service handles it from there. A copy stays in the App's private storage until you remove the App.</p>
+
+<h2 id="3-how-we-use-your-information">3. How We Use Your Information</h2>
 <ul>
-  <li><strong>Camera access</strong>: Only used when you tap "Take Photo" to capture product images, inventory images, or receipt photos</li>
-  <li><strong>Photo library access</strong>: Only used when you tap "Choose Photo" to select existing images from your device</li>
-  <li><strong>What we access</strong>: Only the specific photo(s) you select for upload</li>
-  <li><strong>Permissions</strong>: You can grant or revoke camera/photo permissions in your device settings at any time</li>
-  <li><strong>Storage</strong>: Selected photos are uploaded to secure Supabase storage buckets (see Section 4.1 for security details)</li>
+  <li><strong>To run the App</strong>: manage your account, store and sync your records, calculate profit and tax estimates, create repeating expenses, and show reports</li>
+  <li><strong>To manage subscriptions</strong>: check whether you have Premium and restore purchases</li>
+  <li><strong>To communicate with you</strong>: send account emails, answer support requests, and tell you about important changes. We send promotional emails only if you agree to them.</li>
+  <li><strong>To keep the App safe and working</strong>: prevent abuse, fix problems and protect accounts</li>
+  <li><strong>To meet legal obligations</strong> and enforce our <a href="./terms/">Terms and Conditions</a></li>
 </ul>
+<p>We do not use your business records for advertising. We do not look at your records unless we need to in order to help you, keep the service secure, or comply with the law.</p>
 
-<h3 id="17-future-integration-data">1.7 Future Integration Data</h3>
-<p>When third-party integrations become available (e.g., eBay, Shopify, Etsy, Amazon):</p>
+<h2 id="4-how-we-share-your-information">4. How We Share Your Information</h2>
+<p>We do not sell or rent your personal information, and we do not share it for advertising.</p>
+<h3 id="41-service-providers">4.1 Service Providers</h3>
 <ul>
-  <li>We will only access data you explicitly authorize</li>
-  <li>Imported data may include: orders, transactions, product information, fees</li>
-  <li>You can disconnect integrations at any time</li>
+  <li><strong>Supabase</strong> stores your account, business records and photos, and sends account emails such as password resets. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase privacy policy</a></li>
+  <li><strong>RevenueCat</strong> manages subscriptions. It receives your ProfitTracker user ID, purchase history and the connection data described in Section 1.5. We do not send it your sales, expenses, inventory or photos. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat privacy policy</a></li>
+  <li><strong>Apple App Store and Google Play</strong> process payments, renewals and refunds under their own privacy policies.</li>
 </ul>
+<p>Service providers that process data for us are required to protect it to a standard equal to this policy and to use it only to provide their services.</p>
 
-<h2 id="2-how-we-use-your-information">2. How We Use Your Information</h2>
-<p>We use your information to:</p>
+<h3 id="42-legal-reasons">4.2 Legal Reasons</h3>
+<p>We may disclose information when the law requires it, or when needed to protect the rights, property or safety of our users, the public or ProfitTracker.</p>
 
-<h3 id="21-provide-and-maintain-the-app">2.1 Provide and Maintain the App</h3>
+<h3 id="43-business-transfers">4.3 Business Transfers</h3>
+<p>If ProfitTracker is involved in a merger, acquisition or sale, your information may transfer to the new owner. We will notify you first, and you will be able to delete your account before the transfer.</p>
+
+<h3 id="44-with-your-consent">4.4 With Your Consent</h3>
+<p>We may share information for other purposes if you ask us to or agree to it. The App lists eBay, Shopify, Etsy and Amazon connections as coming soon. None of them is active, and no data is exchanged with those companies. We will update this policy before that changes.</p>
+
+<h2 id="5-storage-and-security">5. Storage and Security</h2>
 <ul>
-  <li>Create and manage your account</li>
-  <li>Store and sync your business data across devices</li>
-  <li>Process and calculate profit metrics</li>
-  <li>Track inventory items and quantities</li>
-  <li>Automatically create sales records when inventory items are marked as sold</li>
-  <li>Generate reports and analytics</li>
-  <li>Enable CSV/Excel data export (Excel export is a Premium feature)</li>
-  <li>Store product images, inventory images, and receipt photos securely in the cloud</li>
-  <li>Generate temporary signed URLs (valid for 7 days) to display your uploaded images within the App</li>
-  <li>Cache data locally on your device for offline access and faster performance</li>
+  <li>Your account, records and photos are stored with Supabase in the United States.</li>
+  <li>Data is encrypted while it travels between your device and our servers, and while it is stored there.</li>
+  <li>Database rules limit each account to its own records.</li>
+  <li>Photos are kept in private storage and shown through temporary links that expire after 7 days. Anyone who has one of these links can open that photo until the link expires.</li>
 </ul>
+<p>No system is completely secure. Use a strong, unique password, keep your device locked, and tell us right away if you think someone has accessed your account.</p>
 
-<h3 id="22-improve-the-app">2.2 Improve the App</h3>
+<h2 id="6-retention-and-deletion">6. Retention and Deletion</h2>
 <ul>
-  <li>Analyze usage patterns to enhance features</li>
-  <li>Diagnose and fix technical issues</li>
-  <li>Develop new features based on user needs</li>
-  <li>Perform testing and quality assurance</li>
+  <li><strong>While you have an account</strong>: we keep your information until you delete it or your account.</li>
+  <li><strong>Individual records</strong>: you can delete sales, expenses and inventory items in the App. Deleting a record also deletes its photo.</li>
+  <li><strong>Your account</strong>: go to Settings &gt; Danger Zone &gt; Delete Account, or email us. We permanently delete your account, profile, business records and photos within 30 days.</li>
+  <li><strong>Backups</strong>: remaining backup copies are removed within 90 days of account deletion.</li>
+  <li><strong>Subscription records</strong>: we may keep these for up to 7 years for tax and legal reasons. They do not include your business records.</li>
 </ul>
+<p>Deleting your account clears the saved copies of your sales, expenses and inventory from the device you use. Items such as saved filters, templates and biometric login details can remain on that device. Turn off biometric login before you delete your account, then remove the App to clear the rest.</p>
+<p>Deleting your account does not cancel a subscription. Cancel it separately through Apple or Google.</p>
 
-<h3 id="23-manage-subscriptions">2.3 Manage Subscriptions</h3>
+<h2 id="7-your-rights-and-choices">7. Your Rights and Choices</h2>
 <ul>
-  <li>Process premium subscription purchases</li>
-  <li>Verify subscription status</li>
-  <li>Send subscription renewal reminders</li>
-  <li>Manage subscription changes and cancellations</li>
+  <li><strong>See and correct</strong>: view and edit your records in the App, and update your name and phone number in Settings.</li>
+  <li><strong>Get a copy</strong>: Premium users can export sales and expenses to Excel. Anyone can email us for a copy of their data, including inventory, at no charge.</li>
+  <li><strong>Delete</strong>: see Section 6.</li>
+  <li><strong>Withdraw permission</strong>: turn off camera, photos, notifications or biometric login at any time.</li>
 </ul>
+<p>To make a request, email <a href="mailto:profittrackerbusiness@gmail.com">profittrackerbusiness@gmail.com</a>. We may need to confirm that the account is yours. We respond within 30 days.</p>
 
-<h3 id="24-communicate-with-you">2.4 Communicate with You</h3>
+<h3 id="71-california">7.1 California and Other U.S. States</h3>
+<p>Depending on where you live, you may have the right to know what personal information we collect, to access, correct or delete it, and not to be treated differently for using these rights. We do not sell personal information or share it for cross-context behavioral advertising. Because we do not track you across other websites or apps, the App does not respond to Do Not Track signals.</p>
+
+<h3 id="72-europe-and-uk">7.2 European Economic Area and United Kingdom</h3>
+<p>You may have the right to access, correct, delete, restrict or move your personal data, to object to how we use it, and to complain to your local data protection authority. We rely on these legal grounds:</p>
 <ul>
-  <li>Send important updates about the App</li>
-  <li>Respond to your support requests</li>
-  <li>Notify you of policy changes</li>
-  <li>Send promotional communications (with your consent)</li>
+  <li><strong>Our contract with you</strong>: to provide your account, the App and any subscription</li>
+  <li><strong>Legitimate interests</strong>: to keep the App secure and working, and to answer support requests</li>
+  <li><strong>Consent</strong>: for optional access such as camera, photos and notifications, and for promotional emails. You can withdraw it at any time.</li>
+  <li><strong>Legal obligation</strong>: to keep records the law requires</li>
 </ul>
 
-<h3 id="25-legal-and-safety">2.5 Legal and Safety</h3>
-<ul>
-  <li>Comply with legal obligations</li>
-  <li>Enforce our Terms and Conditions</li>
-  <li>Protect against fraud and abuse</li>
-  <li>Resolve disputes</li>
-</ul>
+<h2 id="8-international-users">8. International Users</h2>
+<p>If you use the App from outside the United States, your information will be sent to and stored in the United States, where privacy laws may differ from those in your country.</p>
 
-<h2 id="3-how-we-share-your-information">3. How We Share Your Information</h2>
-<p>We DO NOT sell, rent, or trade your personal information. We only share your information in the following limited circumstances:</p>
+<h2 id="9-childrens-privacy">9. Children's Privacy</h2>
+<p>The App is not intended for children under 13, and we do not knowingly collect their personal information. If you believe a child has given us information, please contact us and we will delete it.</p>
 
-<h3 id="31-service-providers">3.1 Service Providers</h3>
-<p>We share information with trusted third-party service providers who help us operate the App:</p>
-<ul>
-  <li><strong>Supabase (Database, Auth &amp; File Storage)</strong>: Stores your account credentials, business data, inventory data, and uploaded images<br>
-    – Location: United States<br>
-    – Purpose: Data storage, user authentication, and secure file storage<br>
-    – Privacy Policy: https://supabase.com/privacy<br>
-    – Security: All data encrypted in transit (SSL/TLS) and at rest. Row Level Security (RLS) policies ensure you can only access your own data<br>
-    – File Storage: Product images, inventory images, and receipt photos are stored in private storage buckets. Access is controlled via temporary signed URLs (7-day expiry) that only you can generate</li>
-</ul>
-<ul>
-  <li><strong>RevenueCat (Subscriptions)</strong>: Manages premium subscription status<br>
-    – Purpose: Subscription verification and management<br>
-    – Privacy Policy: https://www.revenuecat.com/privacy<br>
-    – What they receive: Your user ID and subscription status (not your transaction data)</li>
-</ul>
-<ul>
-  <li><strong>Apple App Store / Google Play Store</strong>: Processes payments<br>
-    – Purpose: Payment processing (we do not receive your payment information)<br>
-    – They handle billing, subscription management, and payment details</li>
-</ul>
-<p>All service providers are contractually obligated to protect your information and use it only for the purposes we specify.</p>
+<h2 id="10-data-breaches">10. Data Breaches</h2>
+<p>If a data breach affects your personal information, we will notify you within 72 hours of discovering it, explain what happened and what you can do, and notify authorities where the law requires.</p>
 
-<h3 id="32-legal-requirements">3.2 Legal Requirements</h3>
-<p>We may disclose information if required by law:</p>
-<ul>
-  <li>To comply with legal processes (subpoenas, court orders)</li>
-  <li>To enforce our Terms and Conditions</li>
-  <li>To protect our rights, property, or safety</li>
-  <li>To protect users or the public from harm</li>
-</ul>
+<h2 id="11-changes-to-this-policy">11. Changes to This Policy</h2>
+<p>We may update this policy. We will change the "Last Updated" date above and tell you about significant changes by email or in the App.</p>
 
-<h3 id="33-business-transfers">3.3 Business Transfers</h3>
-<p>If ProfitTracker is involved in a merger, acquisition, or sale of assets:</p>
-<ul>
-  <li>Your information may be transferred to the new owner</li>
-  <li>You will be notified via email and in-app notification</li>
-  <li>You will have the option to delete your account before the transfer</li>
-</ul>
-
-<h3 id="34-with-your-consent">3.4 With Your Consent</h3>
-<p>We may share information for other purposes with your explicit consent.</p>
-
-<h2 id="4-data-storage-and-security">4. Data Storage and Security</h2>
-<h3 id="41-where-we-store-your-data">4.1 Where We Store Your Data</h3>
-<ul>
-  <li><strong>Cloud storage</strong>: All account data, transactions, inventory items, and uploaded images are stored on secure Supabase cloud servers located in the United States</li>
-  <li><strong>Device storage</strong>: Some data is cached locally on your device using AsyncStorage for offline access and performance (this never leaves your device)</li>
-  <li><strong>Biometric credentials</strong>: If you enable biometric login, your user ID and email are stored encrypted on your device using Expo SecureStore (not on our servers)</li>
-  <li><strong>File storage</strong>: Product images, inventory images, and receipt photos are uploaded to Supabase Storage in private buckets:
-    <ul>
-      <li><code>product-images</code>: Stores photos of items you sell</li>
-      <li><code>inventory-images</code>: Stores photos of inventory items you track</li>
-      <li><code>receipts</code>: Stores photos of expense receipts</li>
-      <li>Access is controlled via signed URLs that expire after 7 days (automatically refreshed when you view transactions)</li>
-    </ul>
-  </li>
-  <li><strong>Backups</strong>: Data is replicated for backup and disaster recovery purposes</li>
-  <li><strong>No international transfers</strong>: All data remains within the United States</li>
-</ul>
-
-<h3 id="42-how-we-protect-your-data">4.2 How We Protect Your Data</h3>
-<p>We implement industry-standard security measures:</p>
-<ul>
-  <li><strong>Encryption in transit</strong>: All data transmitted between your device and our servers uses SSL/TLS encryption</li>
-  <li><strong>Encryption at rest</strong>: Database data is encrypted when stored on Supabase servers</li>
-  <li><strong>Password security</strong>: Passwords are hashed using bcrypt with industry-standard salt rounds (we never store plain-text passwords)</li>
-  <li><strong>Row Level Security (RLS)</strong>: Database policies ensure users can only access their own data</li>
-  <li><strong>Signed URLs</strong>: Uploaded images are accessed via temporary signed URLs (7-day expiry) that only authenticated users can generate</li>
-  <li><strong>Private storage buckets</strong>: All uploaded images are stored in private buckets with strict access controls</li>
-  <li><strong>Biometric security</strong>: If enabled, biometric credentials are encrypted using your device's secure enclave (iOS Keychain/Android Keystore)</li>
-  <li><strong>Access controls</strong>: Strict access limitations to your data</li>
-  <li><strong>Regular security audits</strong>: Ongoing monitoring for vulnerabilities</li>
-  <li><strong>Secure authentication</strong>: Token-based authentication with automatic expiration</li>
-</ul>
-
-<h3 id="43-data-retention">4.3 Data Retention</h3>
-<ul>
-  <li><strong>Active accounts</strong>: Data is retained as long as your account is active</li>
-  <li><strong>Deleted accounts</strong>: When you delete your account, all data is permanently deleted within 30 days, including:
-    <ul>
-      <li>Account credentials and profile information (email, password, first name, last name, phone number)</li>
-      <li>All sales and expense transactions</li>
-      <li>All inventory items</li>
-      <li>Business profiles</li>
-      <li>Uploaded product images, inventory images, and receipt photos from storage buckets</li>
-      <li>Biometric credentials stored on your device (if enabled)</li>
-      <li>Cached data on your device</li>
-    </ul>
-  </li>
-  <li><strong>Backups</strong>: Backup copies are purged within 90 days of account deletion</li>
-  <li><strong>Subscription records</strong>: Retained for 7 years for tax and legal compliance (does not include your transaction data, only subscription status)</li>
-</ul>
-
-<h3 id="44-your-responsibility">4.4 Your Responsibility</h3>
-<ul>
-  <li>Keep your password secure and confidential</li>
-  <li>Do not share your account credentials</li>
-  <li>Log out from shared devices</li>
-  <li>Report security concerns immediately</li>
-</ul>
-
-<h2 id="5-your-privacy-rights">5. Your Privacy Rights</h2>
-<h3 id="51-access-your-data">5.1 Access Your Data</h3>
-<p>You can access all your data within the App at any time by:</p>
-<ul>
-  <li>Viewing your sales, expenses, and inventory in the App</li>
-  <li>Viewing your uploaded product images, inventory images, and receipt photos</li>
-  <li>Exporting your data via CSV in the Settings (free tier)</li>
-  <li>Exporting your data via Excel/XLSX in the Settings (Premium feature with advanced formatting and charts)</li>
-</ul>
-
-<h3 id="52-correct-your-data">5.2 Correct Your Data</h3>
-<p>You can edit or update your information:</p>
-<ul>
-  <li>Edit transactions and inventory items directly in the App</li>
-  <li>Update your first name, last name, and phone number in Settings &gt; Edit Profile</li>
-  <li>Update your email and currency preferences in Settings</li>
-  <li>Contact support for account-level changes that cannot be made in-app</li>
-</ul>
-
-<h3 id="53-delete-your-data">5.3 Delete Your Data</h3>
-<p>You can delete your data:</p>
-<ul>
-  <li>Delete individual transactions or inventory items within the App</li>
-  <li>Delete uploaded product images, inventory images, or receipt photos from individual records</li>
-  <li>Delete your entire account in Settings &gt; Danger Zone &gt; Delete Account</li>
-  <li>Account deletion is permanent and irreversible</li>
-  <li>All your data will be permanently deleted within 30 days, including:
-    <ul>
-      <li>All sales and expense transactions</li>
-      <li>All inventory items</li>
-      <li>Business profiles</li>
-      <li>Uploaded product images, inventory images, and receipt photos</li>
-      <li>Account credentials and profile information (email, password, first name, last name, phone number)</li>
-      <li>Biometric credentials stored on your device (if enabled)</li>
-    </ul>
-  </li>
-  <li><strong>Important</strong>: This action uses a secure Supabase Edge Function that ensures complete data deletion with cascading deletes across all related tables and storage buckets</li>
-</ul>
-
-<h3 id="54-export-your-data">5.4 Export Your Data (Data Portability)</h3>
-<p>You can export your data:</p>
-<ul>
-  <li><strong>CSV Export (Free &amp; Premium)</strong>: Use the CSV export feature in Settings &gt; Data Export. Exports include all sales and expenses in a standard format</li>
-  <li><strong>Excel Export (Premium Only)</strong>: Use the Excel export feature in Settings &gt; Data Export. Includes advanced formatting, charts, and monthly summaries</li>
-  <li>You can transfer this data to other applications (e.g., QuickBooks, Excel, Google Sheets)</li>
-  <li>Export options include date range filtering (This Month, Last Month, Last 3 Months, Last 6 Months, This Year, Last Year, All Time, Custom Date Range)</li>
-  <li>Exports can include: All Data, Sales Only, or Expenses Only</li>
-</ul>
-
-<h3 id="55-opt-out-of-communications">5.5 Opt-Out of Communications</h3>
-<p>You can control communications:</p>
-<ul>
-  <li>Unsubscribe from promotional emails via the unsubscribe link</li>
-  <li>You will still receive important account and service updates</li>
-</ul>
-
-<h3 id="56-regional-privacy-rights">5.6 Regional Privacy Rights</h3>
-<p><strong>California Residents (CCPA)</strong></p>
-<ul>
-  <li>Right to know what personal information is collected</li>
-  <li>Right to delete personal information</li>
-  <li>Right to opt-out of data sales (we don't sell data)</li>
-  <li>Right to non-discrimination for exercising privacy rights</li>
-</ul>
-<p><strong>European Residents (GDPR)</strong></p>
-<ul>
-  <li>Right to access personal data</li>
-  <li>Right to rectification of inaccurate data</li>
-  <li>Right to erasure ("right to be forgotten")</li>
-  <li>Right to restrict processing</li>
-  <li>Right to data portability</li>
-  <li>Right to object to processing</li>
-  <li>Right to withdraw consent</li>
-</ul>
-<p><strong>Other Regions</strong><br>We respect privacy rights under all applicable laws. Contact us to exercise your rights.</p>
-
-<h2 id="6-childrens-privacy">6. Children's Privacy</h2>
-<p>ProfitTracker is not intended for users under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately, and we will delete such information.</p>
-
-<h2 id="7-international-data-transfers">7. International Data Transfers</h2>
-<p>If you are accessing the App from outside the United States:</p>
-<ul>
-  <li>Your data will be transferred to and stored in the United States</li>
-  <li>By using the App, you consent to this transfer</li>
-  <li>We ensure appropriate safeguards are in place</li>
-</ul>
-
-<h2 id="8-third-party-links">8. Third-Party Links</h2>
-<p>The App may contain links to third-party websites or services (e.g., when integrations are enabled). We are not responsible for the privacy practices of these third parties. We encourage you to read their privacy policies.</p>
-
-<h2 id="9-cookies-and-tracking-technologies">9. Cookies and Tracking Technologies</h2>
-<p>The App uses minimal tracking:</p>
-<ul>
-  <li><strong>Authentication tokens</strong>: To keep you logged in securely (stored on your device)</li>
-  <li><strong>Local storage (AsyncStorage)</strong>: To cache sales/expenses/inventory data for offline functionality and performance (stored on your device only, never transmitted)</li>
-  <li><strong>Biometric credentials (SecureStore)</strong>: To store user ID and email for biometric login (encrypted on your device, never transmitted to servers)</li>
-  <li><strong>Analytics</strong>: We may use anonymized analytics to improve the App (no personally identifiable information)</li>
-</ul>
-<p>We do NOT use:</p>
-<ul>
-  <li>Advertising cookies</li>
-  <li>Cross-site tracking</li>
-  <li>Third-party advertising networks</li>
-  <li>Tracking across other websites or apps</li>
-</ul>
-
-<h2 id="10-changes-to-this-privacy-policy">10. Changes to This Privacy Policy</h2>
-<p>We may update this Privacy Policy from time to time. Changes will be indicated by:</p>
-<ul>
-  <li>An updated "Last Updated" date at the top</li>
-  <li>In-app notification for material changes</li>
-  <li>Email notification for significant changes</li>
-</ul>
-<p>Your continued use of the App after changes constitutes acceptance. We encourage you to review this policy periodically.</p>
-
-<h2 id="11-do-not-track">11. California "Do Not Track" Disclosure</h2>
-<p>We do not track users across third-party websites and therefore do not respond to Do Not Track (DNT) signals.</p>
-
-<h2 id="12-data-breach-notification">12. Data Breach Notification</h2>
-<p>In the unlikely event of a data breach:</p>
-<ul>
-  <li>We will notify affected users within 72 hours of discovery</li>
-  <li>Notifications will be sent via email and in-app alert</li>
-  <li>We will provide details about the breach and steps to protect yourself</li>
-  <li>We will work with authorities as required by law</li>
-</ul>
-
-<h2 id="13-your-consent">13. Your Consent</h2>
-<p>By using ProfitTracker, you consent to:</p>
-<ul>
-  <li>The collection, use, and storage of your information as described</li>
-  <li>The transfer of your data to the United States</li>
-  <li>The use of service providers as outlined in this policy</li>
-</ul>
-
-<h2 id="14-contact-us">14. Contact Us</h2>
-<p>If you have questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us:</p>
-<ul>
-  <li><strong>Email</strong>: <a href="mailto:profittrackerbusiness@gmail.com">profittrackerbusiness@gmail.com</a></li>
-  <li><strong>Privacy Policy</strong>: <a href="https://hourzn.github.io/profit-tracker-policy/#/privacy" target="_blank" rel="noopener">https://hourzn.github.io/profit-tracker-policy/#/privacy</a></li>
-  <li><strong>Terms &amp; Conditions</strong>: <a href="https://hourzn.github.io/profit-tracker-policy/terms/" target="_blank" rel="noopener">https://hourzn.github.io/profit-tracker-policy/terms/</a></li>
-</ul>
-<p>We will respond to all requests within 30 days.</p>
-
-<h2 id="15-transparency-commitment">15. Transparency Commitment</h2>
-<p>We believe in complete transparency regarding your data:</p>
-<p><strong>What we collect</strong>:<br>
-– Account data: Email, password (encrypted), first name, last name, phone number (optional)<br>
-– Transaction data: Sales and expenses you create<br>
-– Inventory data: Items you add to track stock, quantities, purchase prices, and sold status<br>
-– Files: Product images, inventory images, and receipt photos you choose to upload<br>
-– Device-only: Biometric credentials (if enabled), cached data for offline access<br>
-– Usage: App interaction patterns (anonymized)</p>
-
-<p><strong>Why we collect it</strong>:<br>
-– To provide the App's functionality (tracking profits, managing inventory, generating reports)<br>
-– To improve your experience (offline access, faster performance)<br>
-– To secure your account (authentication, biometric login)</p>
-
-<p><strong>Who has access</strong>:<br>
-– You: Full access to all your data<br>
-– Supabase: Infrastructure provider (database, auth, file storage) - subject to strict security policies<br>
-– RevenueCat: Subscription status only (not your transaction data)<br>
-– Apple/Google: Payment processing only (we don't see your payment details)</p>
-
-<p><strong>How long we keep it</strong>:<br>
-– Active accounts: Indefinitely, until you delete<br>
-– Deleted accounts: 30 days for complete removal from all systems<br>
-– Backups: 90 days after account deletion<br>
-– Subscription records: 7 years (legal compliance, no transaction data)</p>
-
-<p><strong>What we DON'T do</strong>:</p>
-<ul>
-  <li>❌ We don't sell your data</li>
-  <li>❌ We don't share data with advertisers</li>
-  <li>❌ We don't use your data for purposes other than providing the App</li>
-  <li>❌ We don't track you across other websites</li>
-  <li>❌ We don't read your data unless required for support or legal reasons</li>
-  <li>❌ We don't collect biometric data (stored on your device only)</li>
-  <li>❌ We don't access your entire photo library (only photos you select)</li>
-</ul>
-
-<p><strong>Your control</strong>:<br>
-– View all your data in the App (sales, expenses, inventory)<br>
-– Export data anytime (CSV for free, Excel for Premium)<br>
-– Edit or delete individual transactions and inventory items<br>
-– Delete uploaded images from transactions and inventory<br>
-– Disable biometric login anytime<br>
-– Delete your entire account permanently<br>
-– Revoke camera/photo permissions in device settings</p>
-
-<p><strong>File Storage Details</strong>:<br>
-– Product images, inventory images, and receipts stored in private Supabase storage buckets<br>
-– Accessed via temporary signed URLs (7-day expiry, auto-refreshed)<br>
-– Row Level Security ensures only you can access your files<br>
-– Deleted automatically when you delete transactions, inventory items, or your account</p>
-
-<p><strong>Inventory Feature Details</strong>:<br>
-– Track items you purchase before selling them<br>
-– Store purchase price, quantity, date, category, and photos<br>
-– Mark items as sold with partial quantity support (e.g., sell 5 of 10 items)<br>
-– When marked as sold, a sale is automatically created in your sales records<br>
-– Free users limited to 15 inventory items; Premium users have unlimited<br>
-– All inventory data is subject to the same security and privacy protections as other data</p>
-
-<p><strong>Biometric Authentication Details</strong>:<br>
-– Your Face ID/Touch ID/Fingerprint data NEVER leaves your device<br>
-– We only store your user ID and email (encrypted) on your device<br>
-– Uses your device's native biometric system (iOS LocalAuthentication API, Android BiometricPrompt)<br>
-– We only know if you have biometric enabled (true/false), not your actual biometric data</p>
-
-<p><strong>Data Security</strong>:<br>
-– SSL/TLS encryption for all network traffic<br>
-– Row Level Security policies on database<br>
-– Encrypted password storage (bcrypt hashing)<br>
-– Private storage buckets with signed URL access<br>
-– Biometric credentials use device secure enclave (iOS Keychain, Android Keystore)</p>
-
-<hr>
-<p><strong>Thank you for trusting ProfitTracker with your business data. We take this responsibility seriously and are committed to protecting your privacy.</strong></p>
-<p><em>Last Updated: December 24, 2025</em></p>
+<h2 id="12-contact-us">12. Contact Us</h2>
+<p>For questions or requests about your privacy, email <a href="mailto:profittrackerbusiness@gmail.com">profittrackerbusiness@gmail.com</a>. You can also read our <a href="./terms/">Terms and Conditions</a>.</p>
       </article>
     </section>
 
