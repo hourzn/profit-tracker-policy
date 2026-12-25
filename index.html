@@ -127,8 +127,8 @@
 <h2 id="summary">The Short Version</h2>
 <ul>
   <li>We collect the account details you give us and the business records you enter, so the App can store them, sync them and work out your profit.</li>
-  <li>We do not sell your data, show ads, or track you across other apps or websites. The App contains no advertising or analytics SDKs.</li>
-  <li>Two companies process data for us: Supabase (accounts, database and photo storage) and RevenueCat (subscriptions). Apple or Google handles your payment.</li>
+  <li>We do not sell your data, show ads, or track you across other apps or websites. We do not run advertising or usage analytics in the App.</li>
+  <li>Two companies process data for us: Supabase (accounts, database and photo storage) and RevenueCat (subscriptions). Apple or Google handles your payment. On Android, the tool that reads receipt text also sends technical data to Google.</li>
   <li>You can delete your account and its data in Settings, or by emailing us.</li>
 </ul>
 
@@ -143,22 +143,24 @@
   <li><strong>Password</strong>: stored on our servers only as a secure hash, never as plain text</li>
   <li><strong>First and last name</strong></li>
   <li><strong>Phone number</strong>: optional when you register</li>
+  <li><strong>Policy version</strong>: which version of this policy and our terms applied when you signed up (version 1.6 and later)</li>
 </ul>
 
 <h3 id="12-business-records">1.2 Business Records You Enter</h3>
 <p>We store the records you create so they are available whenever you sign in:</p>
 <ul>
-  <li><strong>Sales</strong>: product name, category, quantity, cost, price, date, tags, notes, an optional photo, and any marketplace, fees and shipping cost you enter</li>
+  <li><strong>Sales</strong>: product name, category, quantity, cost, price, date, tags, notes, an optional photo, and any marketplace, fees, shipping cost and sales tax you enter</li>
   <li><strong>Expenses</strong>: name, category, amount, date, vendor, notes, an optional receipt photo, whether and how often the expense repeats, and any mileage distance and rate you enter</li>
   <li><strong>Inventory</strong>: item name, category, quantity, purchase price and date, tags, notes and an optional photo</li>
   <li><strong>Businesses</strong>: business names, descriptions and your default business</li>
   <li><strong>Goals and preferences</strong>: profit goals and when you reach them, category choices, custom categories and currency</li>
 </ul>
-<p>If you use CSV import (Premium, in versions released after 1.5), the App reads the file you choose on your device and saves the rows you import as records. We do not receive the file itself.</p>
+<p>If you use CSV import (Premium, in version 1.6 and later), the App reads the file you choose on your device and saves the rows you import as records. We do not receive the file itself.</p>
 <p>Please do not put sensitive information, such as card numbers or government ID numbers, in notes or photos.</p>
 
 <h3 id="13-photos-and-camera">1.3 Photos and Camera</h3>
 <p>Adding photos is optional. The App uses your camera only when you choose to take a photo, and it uploads only the photos you take or select in the App. An image file can contain embedded details, such as when or where it was taken. We do not read or use those details. You can turn off camera and photo access at any time in your device settings.</p>
+<p><strong>Receipt scanning</strong> (Premium, in version 1.6 and later): your device reads the text in the photo to suggest an amount, date and vendor. We do not send the photo to a scanning service. If you save the expense, the photo is uploaded as its receipt, like any other receipt photo.</p>
 
 <h3 id="14-subscription-information">1.4 Subscription Information</h3>
 <p>If you view or buy a subscription, we receive your subscription status and purchase history through RevenueCat. We never receive your card number or other payment details.</p>
@@ -166,6 +168,7 @@
 <h3 id="15-technical-information">1.5 Technical Information</h3>
 <ul>
   <li><strong>Connection data</strong>: when the App contacts Supabase or RevenueCat, those services receive technical information such as your IP address, app version and device type. RevenueCat may use your IP address to work out your country.</li>
+  <li><strong>Google text reader (Android, version 1.6 and later)</strong>: receipt scanning on Android uses Google ML Kit. It sends Google technical data for diagnostics and usage analytics, such as device model, operating system and app version, an identifier for that installation of the App, performance, errors, and the size and format of what it processes. We do not receive this data. iPhone and iPad use Apple's built-in text reader instead.</li>
   <li><strong>App store reports</strong>: Apple or Google may give us crash reports and combined usage statistics if you have chosen to share them in your device settings.</li>
   <li><strong>Support messages</strong>: if you email us, we receive your email address and what you write. The feedback button in Settings also adds your platform (iOS or Android) and app version to the draft, which you can edit before sending.</li>
 </ul>
@@ -175,7 +178,7 @@
 <h3 id="21-local-data">2.1 Saved App Data</h3>
 <p>To load faster, the App keeps a copy of your sales, expenses, inventory, goals and categories on your device. If you add a record while offline, the App keeps it and any photo on your device until it can sync. It also remembers your most recent entry so you can add a similar one quickly. Some information is kept only on your device and is not sent to our servers:</p>
 <ul>
-  <li>Saved filters, sort order and quick templates</li>
+  <li>Saved filters, sort order, quick templates and marketplace fee presets</li>
   <li>Tax settings, including your selected state, and your default mileage rate</li>
   <li>Appearance and reminder settings, and milestones you have reached</li>
 </ul>
@@ -190,7 +193,7 @@
 </ul>
 
 <h3 id="23-reminders">2.3 Reminders</h3>
-<p>If you allow notifications, the App shows daily reminders, a weekly recap, and alerts about your goals and milestones. They are created on your device, not sent from our servers. Some include figures from your records, such as weekly profit or inventory value, and may appear on your lock screen. You can turn reminders off in the App or in your device settings.</p>
+<p>If you allow notifications, the App shows daily reminders, a weekly recap, and alerts about your goals, milestones, repeating expenses and unsold stock. They are created on your device, not sent from our servers. Some include figures from your records, such as weekly profit or inventory value, and may appear on your lock screen. You can turn reminders off in the App or in your device settings.</p>
 
 <h3 id="24-exported-files">2.4 Exported Files</h3>
 <p>When you export your records, the App creates the file on your device and opens the share menu. You choose where it goes, and that app or service handles it from there. A copy stays in the App's private storage until you remove the App.</p>
@@ -211,6 +214,7 @@
 <ul>
   <li><strong>Supabase</strong> stores your account, business records and photos, and sends account emails such as password resets. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase privacy policy</a></li>
   <li><strong>RevenueCat</strong> manages subscriptions. It receives your ProfitTracker user ID, purchase history and the connection data described in Section 1.5. We do not send it your sales, expenses, inventory or photos. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat privacy policy</a></li>
+  <li><strong>Google ML Kit</strong> reads receipt text on Android devices and receives the technical data described in Section 1.5. <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a></li>
   <li><strong>Apple App Store and Google Play</strong> process payments, renewals and refunds under their own privacy policies.</li>
 </ul>
 <p>Service providers that process data for us are required to protect it to a standard equal to this policy and to use it only to provide their services.</p>
