@@ -60,7 +60,6 @@
     .title{font-weight:700}
 
     .grid{display:grid; grid-template-columns: 280px 1fr; gap:26px}
-    @media (max-width: 920px){ .grid{grid-template-columns: 1fr} .toc{position:static; max-height:none}}
 
     .card{background:linear-gradient(180deg, color-mix(in oklab, var(--panel) 86%, transparent), var(--panel)); border:1px solid color-mix(in oklab, var(--text) 10%, transparent); border-radius:18px; box-shadow: var(--shadow)}
 
@@ -72,6 +71,8 @@
     .toc h3{margin:0 0 10px; font-size:1rem; color:var(--muted)}
     .toc a{display:block; padding:6px 8px; border-radius:8px; text-decoration:none; color:inherit}
     .toc a:hover, .toc a.active{background:color-mix(in oklab, var(--brand) 18%, transparent); color:var(--text)}
+
+    @media (max-width: 920px){ .grid{grid-template-columns: 1fr} .toc{position:static; max-height:none}}
 
     .content{padding:26px}
     .content h2, .content h3{scroll-margin-top: 90px}
